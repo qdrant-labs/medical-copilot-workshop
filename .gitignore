@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.pyc.*
+*.pyd
+*.pyo
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.venv/
+venv/
+env/
+ENV/
+.env
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Workshop snapshots (large; regenerate via scripts/build_collection.py)
+scripts/snapshots/
+
+# macOS
+.DS_Store
