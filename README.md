@@ -4,12 +4,6 @@ A hands-on workshop that builds a small biomedical research copilot one capabili
 
 ## Setup
 
-```bash
-cp .env.example .env          # add your OpenAI API key
-docker compose up -d          # start local Qdrant + Neo4j
-pip install -r requirements.txt
-```
-
 The notebooks connect to a **pre-populated local Qdrant (Vector Search Engine) + Neo4j (Graph database)**. 
 Full setup (Docker images, sanity check, prepopulating scripts, troubleshooting) is in [`prerequisites.md`](prerequisites.md).
 
