@@ -158,9 +158,9 @@ Verify:
 
 ## **Troubleshooting**
 
-**Port already in use** Something else on your machine is occupying `6333` or `7474`. Either stop that process or change the ports in `docker-compose.yml`.
-**Docker Desktop not running** Start Docker Desktop first, then re-run `docker compose up -d`.
-**Blank Qdrant dashboard** The dashboard is a static UI served by Qdrant, a white screen is almost always cached assets. Hard-refresh (**Cmd+Shift+R**) or open it in a private window.
-**Neo4j asks you to change the password on first login** The `docker-compose.yml` sets the password to `workshop123` via `NEO4J_AUTH`. If you see a password prompt in the Neo4j browser UI, use `neo4j / workshop123`. If you started Neo4j without the compose file, the default is `neo4j / neo4j` and it will ask you to change it — update `.env` accordingly.
-**OpenAI key not found** Make sure your `.env` file exists in the repo root with `OPENAI_API_KEY=sk-...`. The notebooks load it automatically. If running scripts outside notebooks, export it in your shell.
-**WSL2 / Windows** All commands above work in a WSL2 terminal. Make sure Docker Desktop has WSL2 integration enabled under Settings → Resources → WSL Integration.
+**Port already in use** Something else on your machine is occupying `6333` or `7474`. Either stop that process or change the ports in `docker-compose.yml`.  
+**Docker Desktop not running** Start Docker Desktop first, then re-run `docker compose up -d`.  
+**Blank Qdrant dashboard** The dashboard is a static UI served by Qdrant, a white screen is almost always cached assets. Hard-refresh (**Cmd+Shift+R**) or open it in a private window.  
+**Neo4j asks you to change the password on first login** The `docker-compose.yml` sets the password to `workshop123` via `NEO4J_AUTH`. If you see a password prompt in the Neo4j browser UI, use `neo4j / workshop123`. If you started Neo4j without the compose file, the default is `neo4j / neo4j` and it will ask you to change it — update `.env` accordingly.  
+**OpenAI key not found** Make sure your `.env` file exists in the repo root with `OPENAI_API_KEY=sk-...`. The notebooks load it automatically. If running scripts outside notebooks, export it in your shell.  
+**WSL2 / Windows** All commands above work in a WSL2 terminal. Make sure Docker Desktop has WSL2 integration enabled under Settings → Resources → WSL Integration.  
