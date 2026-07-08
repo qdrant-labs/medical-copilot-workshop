@@ -15,10 +15,10 @@ Run them in order. Each adds a context provisioning tool that is capable of answ
 |----|---------------------------|---------------------------------|----------------------------------------------|
 | 00 | Setup                     | connect + preview data          | —                                            |
 | 01 | Vanilla LLM               | vanilla LLM Q&A                 | -                                            |
-| 02 | Vector Search             | dense semantic search           | "find papers about X" (grounded, real PMIDs) |
-| 03 | Hybrid + Recommendations  | dense + BM25 (hybrid); recommend| "…with this exact term"; "like this not that"|
-| 04 | Graph Retrieval           | traverse citations, authors,... | "…and who / how are these connected"         |
-| 05 | Context Engineering       | route + compose the tools       | all above → the copilot picks the tools      |
+| 02 | Vanilla RAG               | dense semantic search           | "find papers about X" (grounded, real PMIDs) |
+| 03 | Vector Search             | dense + BM25 (hybrid); recommend| "…with this exact term"; "like this not that"|
+| 04 | Graph Database            | traverse citations and authors  | "…and who / how are these connected"         |
+| 05 | Context Engineering       | route + compose the tools       | 03 + 04 → the copilot picks the tools        |
 
 ## Architecture of a Copilot
 
