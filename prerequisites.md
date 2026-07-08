@@ -15,7 +15,8 @@ Here are useful links:
 * Python 3.13  
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Mac/Linux) or Docker \+ WSL2 (Windows)  
 * An OpenAI API key, [platform.openai.com](https://platform.openai.com/)  
-* git
+* git  
+* ~5 GB free disk space (Docker images ~1.3 GB, the Python environment, and the pre-populated databases and their snapshots)
 
 ---
 
@@ -148,6 +149,8 @@ python scripts/build_graph.py         # builds the citation / authorship / MeSH 
 ```
 
 `build_collection.py` calls the OpenAI embeddings API (a few minutes and a few cents for the full corpus); `build_graph.py` runs local Cypher.
+
+Once the collections are built, `build_collection.py` also writes a snapshot of each (`pubmed_dense.snapshot`, `pubmed_hybrid.snapshot`, ~270 MB total) to `scripts/snapshots/`. This is a convenience: `python scripts/upload_snapshot.py` restores those snapshots straight into a fresh Qdrant, so you (or another attendee) can re-provision the collections without re-embedding, no OpenAI calls or network needed.
 
 Verify:
 
